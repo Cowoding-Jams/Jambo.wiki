@@ -3,6 +3,15 @@
 - Linter: eslint
 
 ### Ideas
+- Linter settings:
+  - brackets, forced semicolon
+    ```typescript
+    if (condition) {
+      doSomething();
+    }
+    ```
+  - max line length = 80
+  
 
 ## General Stuff
 ### Language & core idea:
