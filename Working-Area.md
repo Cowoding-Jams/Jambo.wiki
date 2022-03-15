@@ -1,3 +1,9 @@
+## Working Rules
+### Approved
+- Linter: eslint
+
+### Ideas
+
 ## General Stuff
 ### Language & core idea:
 - building everything from the ground up
@@ -5,7 +11,6 @@
 - slash commands
 - linter suggestions:
   - eslint
-
 
 ### Database ideas:
 - enmap
