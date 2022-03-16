@@ -81,7 +81,7 @@
   - creating polls on request
     - discarding proposals that were least voted last time when there are more then a number of ideas
     - saving the poll and all its data when created
-  - reading the reactions and saving changes
+  - reading the reactions and saving changes (limit of 20)
   - limiting the number of votes
     - removing unvalid votes and notifing the person
   - timing polls (checking if time is over etc.)
