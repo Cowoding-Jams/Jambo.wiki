@@ -10,7 +10,8 @@
       doSomething();
     }
     ```
-  - max line length = 80
+  - max line length = 120
+  - double quotes `"..."`
   
 
 ## General Stuff
