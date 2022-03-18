@@ -48,6 +48,10 @@
 
 <ins>Other ideas:</ins>
 
+## Ideas
+- a command for country stats
+- a welcome message and introduction from the bot
+
 ## Functionality Explained
 ### Basics 
 - Input system
