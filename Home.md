@@ -1,4 +1,4 @@
-Welcome to the Jam-Bot wiki!
+Welcome to the Jambo wiki!
 
 # Overview of all the features
 ## General features
