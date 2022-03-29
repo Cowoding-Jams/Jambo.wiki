@@ -1,6 +1,10 @@
 ## Working Rules
 If your code is hard to understand please use a comment to summarize.
 
+## Ideas
+- a command for country stats
+- a welcome message and introduction from the bot
+
 ## Functionality Explained
 ### Basics 
 - Input system
