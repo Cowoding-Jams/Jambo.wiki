@@ -23,9 +23,9 @@ First things first: to run the bot on your own you need the `node.js` framework 
 This should give you an overview over the important things to know to use our codebasis.
 
 ### Scripts
-Currently there are 4 scripts [definied](../Jambo/master/package.json) for this project.  
+Currently there are 4 scripts [definied](https://github.com/Cowoding-Jams/Jambo/blob/main/package.json) for this project.  
 You can run them by using `npm run [script name]`   
 - `prettify` to let eslint and prettier look over the code and enforce the specified beauty standards 
-- `build` to compile the TypeScript to JavaScript code with the [tsconfig.json](../Jambo/master/tsconfig.json)
+- `build` to compile the TypeScript to JavaScript code with the [tsconfig.json](https://github.com/Cowoding-Jams/Jambo/blob/main/tsconfig.json)
 - `run` to run the main script (`start.js`)
 - `start` as a shorthand for `build` and then `run`
