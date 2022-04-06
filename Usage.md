@@ -1,4 +1,4 @@
-At first this page is divided into 2 big categories for two different groups of people.
+This page is divided into 2 big categories for two different groups of people.
 - The ["Configuring and running the bot"](#configuring-and-running-the-bot) section is mostly dedicated to people who may be new to all this and just want to use the bot we created on their own server.
 - The ["Development"](#development) part is there to help other developers work on their own version of the bot and create truely amazing things.
 
