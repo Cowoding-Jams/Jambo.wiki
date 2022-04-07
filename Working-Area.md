@@ -1,7 +1,9 @@
 The Working-Area is there for us internal developers to organize everything during the main building phase. It probably won't be interesting to you as someone from the outside.
 
 # Working Rules
-If your code is hard to understand please use a comment to summarize. :)
+If your code is hard to understand please use a comment to summarize. :)  
+Use < > for required and [ ] for optional arguments.  
+The square brackets may also be used to indicate that this is a placeholder (i.e. [username]).
 
 # Ideas/Brainstorming
 - a command for country stats
@@ -47,81 +49,74 @@ If your code is hard to understand please use a comment to summarize. :)
   - direct messages
 
 ## Poll system 
-(chronological)
+In chronological order and these are subcommands.
+
+### Proposals
+| Input (Syntax)                                  | Description                                                                                                                           | Logic                                                                                    | Output |
+| :---------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------- | :----- |
+| `/poll newProposal <name> <description> [time]` | register a new proposal with a very short name (something like "pi-day") a description and specified time (i.e. 24h, 5 days, 2 weeks) | storing the proposal with the data (also with the id of the person who used the command) | -      |
+| `/poll deleteProposal <name>`                   | deleting a proposal (limited to admins/mods and the original creator of the proposal)                                                 | deleting the database entry                                                              | -      |
+|                                                 |                                                                                                                                       |                                                                                          |        |
 
 ### Creation
-| Input (Syntax) | Description | Logic | Output |
-| :------------- | :---------: | :---: | -----: |
-| `/poll /`      |             |       |        |
-|                |             |       |        |
-|                |             |       |        |
+| Input (Syntax)                                                                                                    | Description                                                                                                                        | Logic                                                              | Output                                                            |
+| :---------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------- | :---------------------------------------------------------------- |
+| `/poll create <pollName> <voting start-end> [jam start-end] [number of votes] [maximum number of options]`        | creating a new poll with the most important details (number of votes defaults to a percentage)                                     | making a new entry in the database with the correct formatted data | overview of the stored data and notice about missing informations |
+| `/poll createFromTemplate <pollName> <templateName>`                                                              | creates a new poll with the settings of one of the templates                                                                       | same as above                                                      | same as above                                                     |
+| `/poll createNewTemplate <name> [voting start-end] [jam start-end] [number of votes] [maximum number of options]` | creates a new template with the [voting start-end] for example being something like: "next Wednesday to Saturday" (relative dates) | stores the template under the name                                 | summary of everything                                             |
+| `/poll editTemplate <name> [voting start-end] [jam start-end] [number of votes]  [maximum number of options]`     | editing a template                                                                                                                 | edits the template internally                                      | summary of the new settings                                       |
+
 
 ### Voting
-| Input (Syntax) | Description | Logic | Output |
-| :------------- | :---------: | :---: | -----: |
-| `/poll /show`  |             |       |        |
-|                |             |       |        |
-|                |             |       |        |
+- limiting the number of votes (if necessary removing unvalid votes and notifing the person)
+
+| Input (Syntax)         | Description                                                       | Logic                                                                                                                                              | Output                                                                      |
+| :--------------------- | :---------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------- |
+| `"when voting starts"` | reducing the number of proposals to the maximum number of options | only picking a selection of the registered proposals with the following order 1. all new proposals 2. the highest voted from last time 3. the rest | -                                                                           |
+| `"when voting starts"` | making the poll available and showing it in a channel             | -                                                                                                                                                  | embed with all the options, the option to vote, the dates (just everything) |
+|                        |                                                                   |                                                                                                                                                    |                                                                             |
 
 ### Evaluation
-(`"automatically"` means that action should automatically get executed when the time of the poll has ended)
 
-| Input (Syntax)    |         Description          |       Logic        |                Output |
-| :---------------- | :--------------------------: | :----------------: | --------------------: |
-| `"automatically"` |       closing the poll       | storing the winner |                       |
-| `"automatically"` |     sharing the results      |                    | Announcing the winner |
-| `"automatically"` | creating the results channel |                    |                       |
-
-
-### Input
-  - starting a poll
-  - inputing the settings (voting start/end, number of votes, jam start/end)
-    - templates for the settings (next sunday start, voting two days before that etc.)
-  - new proposals for the polls with a choosen emoji as identifer 
-  - deleting proposals (only valid for your own proposal and for the admins)
-  - controlls for the admins to change the inputs of others if necessary
-  
-  - format idea:
-    /proposal [...]
-    - add [title] [description] [sources]
-    - remove [title]
-    - list --> returns a list of all proposals
-    
-    /create [...] # create poll from a template
-    - fromTemplate [templateName] --> returns settings
-
-### Logic
-  - save the proposals
-  - creating polls on request
-    - discarding proposals that were least voted last time when there are more then a number of ideas
-    - saving the poll and all its data when created
-  - reading the reactions and saving changes (limit of 20)
-  - limiting the number of votes
-    - removing unvalid votes and notifing the person
-  - timing polls (checking if time is over etc.)
-  - evaluating the poll
-
-### Output
-  - publishing polls and adding reactions
-    - date, number of votes, start/end, proposals in embed
-  - sharing the winner of the poll
-  - ping/reminder when the jam starts
-
-## Reaction roles
-- color roles 
-  - changing the colors
-  - creating the roles (with the right hirachy)
-  - outputing the availabe colors to choose from
-- interest roles (roles for programming language, systems etc. - also by reactions)
-  - creating the roles
-  - match the emojis with the logos to the things
-  - creating a selection message
-
-## Channels 
-- creating a result channel with the right name when a jam starts
-- moving them to the results archive
+| Input (Syntax)       | Description                  | Logic                                                                | Output                                                       |
+| :------------------- | :--------------------------- | :------------------------------------------------------------------- | :----------------------------------------------------------- |
+| `"when voting ends"` | closing the poll             | storing the winner                                                   | -                                                            |
+| `"when voting ends"` | sharing the results          | -                                                                    | Announcing the winner                                        |
+| `"when voting ends"` | further planning             | -                                                                    | Asking for a Timeframe for the jam                           |
+| `/poll setTime`      | setting the time for the jam | storing the Timeframe and creating the event for when the jam starts | Responding with the timeframe with Unix timestamps to verify |
 
 
+### Jam
+| Input (Syntax)      | Description                                   | Logic | Output                                                                 |
+| :------------------ | :-------------------------------------------- | :---- | :--------------------------------------------------------------------- |
+| `"when jam starts"` | creating the results channel                  |       | Creating a channel under a category with the name "[jam-name]-results" |
+| `"when jam starts"` | moving the old results channel to the archive |       |                                                                        |
+| `"when jam starts`  | reminder                                      | -     | message with ping as a reminder that the jam starts soon               |
+|                     |                                               |       |                                                                        |
+
+### Administration
+| Input (Syntax)       | Description                                                | Logic | Output              |
+| :------------------- | :--------------------------------------------------------- | :---- | :------------------ |
+| `/poll list <thing>` | lists things like all the stored templates, polls, winners |       | embed with the data |
+
+
+## Roles
+### Color Roles
+| Input (Syntax)                      | Description                                        | Logic                                                                                                | Output                                                  |
+| :---------------------------------- | :------------------------------------------------- | :--------------------------------------------------------------------------------------------------- | :------------------------------------------------------ |
+| `/colorRoles pick <color>`          | selecting a color from all the options             | if there is no role for that color yet create it and check if some role is unused (if yes delete it) | "This fits you great [username] :)"                     |
+| `/colorRoles add <name> <colorHex>` | adding a color with its hexadecimal code           | storing that color with its name in a database                                                       | -                                                       |
+| `/colorRoles show`                  | creates an overview with all the registered colors | -                                                                                                    | some kind of picture with all the colors and their name |
+|                                     |                                                    |                                                                                                      |                                                         |
+
+### Interest Roles
+(roles for your favourite programming language, systems etc.)
+| Input (Syntax)                      | Description                                                     | Logic                                                                                                   | Output                                                                                                  |
+| :---------------------------------- | :-------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------ |
+| `/interestRoles pick <name>`        | selecting something from all the options                        | if there is no role for that interest yet create it and check if some role is unused (if yes delete it) | "You currently share that interest with [number of people with that role] people here on the server :)" |
+| `/interestRoles add <name> [emoji]` | adding a new entry (with an emoji maybe? idk if thats possible) | storing that interest with its name in a database                                                       | -                                                                                                       |
+| `/interestRoles show`               | creates an overview with all the registered colors              | -                                                                                                       | an embed with a list of all the interests                                                               |
+|                                     |                                                                 |                                                                                                         |                                                                                                         |
 
 # Archive
 ## Core
