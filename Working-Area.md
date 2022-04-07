@@ -1,22 +1,79 @@
-## Working Rules
-If your code is hard to understand please use a comment to summarize.
+The Working-Area is there for us internal developers to organize everything during the main building phase. It probably won't be interesting to you as someone from the outside.
 
-## Ideas
+# Working Rules
+If your code is hard to understand please use a comment to summarize. :)
+
+# Ideas/Brainstorming
 - a command for country stats
-- a welcome message and introduction from the bot
+  - `/countryStats country: Buthan stats: all` (gives information like the population size, the capital etc.)
+- a welcome message and introduction from the bot for new server members
+  - everyone who joins the server gets a message like: "Hey, welcome on Cowoding Jams! My name is ... and I am the brain behind this server." etc.
+- a tex feature for inline and block equations
+  - `/tex inText: My favourite function is $x^2$` (or with `$$ $$` for block equations with text) (responds with an Image of the text converted to Tex)
+  - `/tex equation: y^2 + x^2 = 4` (responds with the rendered equation)
+- a calculator
+  - wolfram alpha queries maybe with `/calculator /wolframAlpha`
+  - just simple operations
 
-## Functionality Explained
-### Basics 
+
+# Key Aspects
+## Language & core
+- building everything from the ground up
+- Typescript, Discord.js
+- slash commands only
+  
+## Name ideas
+- Jam Bot
+- Jambo
+- Akeon
+- Ayle
+- Ayde
+
+## Database
+- enmap
+- josh
+- sql (mysql, mariadb, pgsql)
+
+## Hosting
+- root Server, Raspberry Pi (Lucy)
+
+# Functionality
+## Basics 
 - Input system
-  - slash commands
-  - text commands
+  - slash commands with subcommands and parameters
 - Output system
   - embeds
   - reactions
   - direct messages
 
-### Poll system 
-- Input
+## Poll system 
+(chronological)
+
+### Creation
+| Input (Syntax) | Description | Logic | Output |
+| :------------- | :---------: | :---: | -----: |
+| `/poll /`      |             |       |        |
+|                |             |       |        |
+|                |             |       |        |
+
+### Voting
+| Input (Syntax) | Description | Logic | Output |
+| :------------- | :---------: | :---: | -----: |
+| `/poll /show`  |             |       |        |
+|                |             |       |        |
+|                |             |       |        |
+
+### Evaluation
+(`"automatically"` means that action should automatically get executed when the time of the poll has ended)
+
+| Input (Syntax)    |         Description          |       Logic        |                Output |
+| :---------------- | :--------------------------: | :----------------: | --------------------: |
+| `"automatically"` |       closing the poll       | storing the winner |                       |
+| `"automatically"` |     sharing the results      |                    | Announcing the winner |
+| `"automatically"` | creating the results channel |                    |                       |
+
+
+### Input
   - starting a poll
   - inputing the settings (voting start/end, number of votes, jam start/end)
     - templates for the settings (next sunday start, voting two days before that etc.)
@@ -33,7 +90,7 @@ If your code is hard to understand please use a comment to summarize.
     /create [...] # create poll from a template
     - fromTemplate [templateName] --> returns settings
 
-- Logic
+### Logic
   - save the proposals
   - creating polls on request
     - discarding proposals that were least voted last time when there are more then a number of ideas
@@ -43,13 +100,14 @@ If your code is hard to understand please use a comment to summarize.
     - removing unvalid votes and notifing the person
   - timing polls (checking if time is over etc.)
   - evaluating the poll
-- Output
+
+### Output
   - publishing polls and adding reactions
     - date, number of votes, start/end, proposals in embed
   - sharing the winner of the poll
   - ping/reminder when the jam starts
 
-### Reaction roles
+## Reaction roles
 - color roles 
   - changing the colors
   - creating the roles (with the right hirachy)
@@ -59,34 +117,15 @@ If your code is hard to understand please use a comment to summarize.
   - match the emojis with the logos to the things
   - creating a selection message
 
-### Channels 
+## Channels 
 - creating a result channel with the right name when a jam starts
 - moving them to the results archive
 
-## General Stuff
-### Language & core idea:
-- building everything from the ground up
-- Typescript, Discord.js
-- slash commands
 
-### Database ideas:
-- enmap
-- josh
-- sql (mysql, mariadb, pgsql)
 
-### Name ideas:
-- Jam Bot
-- Jambo
-- Akeon
-- Ayle
-- Ayde
-
-### Hosting ideas:
-- root Server, Raspberry Pi (Lucy)
-
-## Archive
-### Code basis ideas (as backup):
-<ins>Wilson:</ins>
+# Archive
+## Core
+### Wilsons ideas
 - Guidebot https://github.com/AnIdiotsGuide/guidebot (and guidebot class)
   - Simple to use, and modify. Has the basics for what you would want, args. flags and perms for commands, Has the base event handler, command handler and slash command handler (but slash commands are a bit weird.) Also by default includes a db for misc stuff so no setup needed.
 - Sapphire https://www.sapphirejs.dev/
