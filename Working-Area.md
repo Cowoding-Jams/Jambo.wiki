@@ -5,6 +5,9 @@ If your code is hard to understand please use a comment to summarize. :)
 Use < > for required and [ ] for optional arguments.  
 The square brackets may also be used to indicate that this is a placeholder (i.e. [username]).
 
+# ToDo
+- being able to update a specific command (reregistering and deploying it without having to restart the bot)
+
 # Ideas/Brainstorming
 - a command for country stats
   - `/countryStats country: Buthan stats: all` (gives information like the population size, the capital etc.)
