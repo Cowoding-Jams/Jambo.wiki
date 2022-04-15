@@ -29,3 +29,13 @@ You can run them by using `npm run [script name]`
 - `build` to compile the TypeScript to JavaScript code with the [tsconfig.json](https://github.com/Cowoding-Jams/Jambo/blob/main/tsconfig.json)
 - `run` to run the main script (`start.js`)
 - `start` as a shorthand for `build` and then `run`
+
+### Logging
+We're using winston as logger to log all the important infos instead of the typical `console.log("")`.  
+This gives us a lot more clearity and order.  
+
+To use it just import the logger from the `logger.ts` in the `src` folder and use `logger.debug("xy")` (or with any other loglevel).  
+(for example importing from one of the command files looks like this: `import logger from "../logger"`)  
+
+You can set the level of detail you want in the your env file to be for example `error`, `warn`, `info` or `debug` (in order of importance). All the other levels can be found [here](https://github.com/winstonjs/winston#logging).
+The error messages will also be stored in the `logs` folder.
