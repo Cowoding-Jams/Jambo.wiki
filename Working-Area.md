@@ -7,10 +7,9 @@ The square brackets may also be used to indicate that this is a placeholder (i.e
 
 # ToDo
 - being able to update a specific command (reregistering and deploying it without having to restart the bot)
+- The commands always get reregistered because the comparison doesnt work
 
 # Ideas/Brainstorming
-- a command for country stats
-  - `/countryStats country: Buthan stats: all` (gives information like the population size, the capital etc.)
 - a welcome message and introduction from the bot for new server members
   - everyone who joins the server gets a message like: "Hey, welcome on Cowoding Jams! My name is ... and I am the brain behind this server." etc.
 - a tex feature for inline and block equations
