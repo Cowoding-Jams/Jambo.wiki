@@ -14,6 +14,10 @@ The square brackets may also be used to indicate that this is a placeholder (i.e
 - a tex feature for inline and block equations
   - `/tex inText: My favourite function is $x^2$` (or with `$$ $$` for block equations with text) (responds with an Image of the text converted to Tex)
   - `/tex equation: y^2 + x^2 = 4` (responds with the rendered equation)
+  - https://quicklatex.com/ - https://github.com/alvesvaren/QuickLaTeX-bot/blob/master/main.py
+  - https://latex.codecogs.com/ - https://github.com/piotrmacha/discord-latexbot/blob/master/bot.py
+  - frog.isima.fr - https://github.com/DXsmiley/LatexBot/blob/master/latexbot.py
+  - https://rtex.probablyaweb.site/ - https://github.com/DXsmiley/mathbot/blob/316ef663a1dbde9fa21fd5de7d62b0d7f5f80748/mathbot/modules/latex/__init__.py#L172
 - a calculator
   - wolfram alpha queries maybe with `/calculator /wolframAlpha`
   - just simple operations
