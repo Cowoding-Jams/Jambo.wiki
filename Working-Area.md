@@ -6,8 +6,7 @@ Use < > for required and [ ] for optional arguments.
 The square brackets may also be used to indicate that this is a placeholder (i.e. [username]).
 
 # ToDo
-- being able to update a specific command (reregistering and deploying it without having to restart the bot)
-- The commands always get reregistered because the comparison doesnt work
+- The commands always get reregistered because the comparison doesnt work [(code)](https://github.com/Cowoding-Jams/Jambo/blob/main/src/events/ready.ts#L44)
 
 # Ideas/Brainstorming
 - a welcome message and introduction from the bot for new server members
