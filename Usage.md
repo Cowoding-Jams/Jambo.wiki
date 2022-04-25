@@ -12,11 +12,21 @@ First things first: to run the bot on your own you need the `node.js` framework 
 4. And use `npm run start` to build the project and run it.
 
 ## How to use the ...
-
+If you already read the homepage you should have a brought overview of what each system is there for and what it can do in principal. Here we go over all the commands in detail.
 ### Poll system
 
-
 ### Role system
+
+### Country info system
+In general the autocompletion will help you a lot to figure out what your options are. Just follow it when you're unsure.
+| Input (Syntax)                                                                                                              | Description                                                                                                                                                                                                                                                                                                 |
+| :-------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/country overview <country>`                                                                                               | Gives you an overview over a country which its most important infos.                                                                                                                                                                                                                                        |
+| `/country random`                                                                                                           | Gives you an overview over a randomly picked country.                                                                                                                                                                                                                                                       |
+| `/country specific <info> <country>`                                                                                        | Gives you a specific piece of data you want for a specified country.                                                                                                                                                                                                                                        |
+| `/country query <sort-criteria> <order> <scale> <filter-criteria> <relation> <filter-value> [include-data - default: true]` | Lets you query the country data with lots of options. You will see which option each parameter has when you test it. When you only want one of the things (sorting or filtering) pick `none` as the criteria. When sorting and filtering the included data will automatically pick the best option to show. |
+
+
 
 # Development
 ## Working with our system 
