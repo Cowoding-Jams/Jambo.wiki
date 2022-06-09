@@ -23,6 +23,7 @@ If you already read the homepage you should have a brought overview of what each
 | :-------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `/latex equation <input> [transparent]` | Returns a single math equation. The input is the code that ends up in the block equation. The boolean option transparent changes the background.                                            |
 | `/latex mixed <input> [transparent]`    | Renders your LaTeX code (input) like a normal LaTeX document with your code ending up in the document enviroment. The transparent mode does the same as above and also defaults to `true`. You can use inline equations and block equations like always.|
+
 To see which packages are all included and can be used see [template.tex](https://github.com/Cowoding-Jams/Jambo/blob/main/src/util/latexCommand/template.tex) 
 
 ### Country info system
