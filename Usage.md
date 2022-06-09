@@ -17,6 +17,13 @@ If you already read the homepage you should have a brought overview of what each
 
 ### Role system
 
+### LaTeX utilities
+[LaTeX](https://en.wikipedia.org/wiki/LaTeX) is a system for rendering beautiful mathematical equations. The LaTeX utilities allow you to input LaTeX code and get a rendered image back.
+| Input (Syntax)                          | Description                                                                                                                                                                                |
+| :-------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/latex equation <input> [transparent]` | Returns a single math equation. The input is the code that end up in the block equation. The boolean option transparent changes the background.                                            |
+| `/latex mixed <input> [transparent]`    | Renders your LaTeX code (input) like a normal LaTeX document with your code ending up in the document enviroment. The transparent mode does the same as above and also defaults to `true`. |
+
 ### Country info system
 In general the autocompletion will help you a lot to figure out what your options are. Just follow it when you're unsure.
 | Input (Syntax)                                                                                                              | Description                                                                                                                                                                                                                                                                                                 |
