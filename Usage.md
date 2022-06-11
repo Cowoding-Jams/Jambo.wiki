@@ -19,10 +19,10 @@ If you already read the homepage you should have a brought overview of what each
 
 ### LaTeX utilities
 [LaTeX](https://en.wikipedia.org/wiki/LaTeX) is a system for rendering beautiful mathematical equations. The LaTeX utilities allow you to input LaTeX code and get a rendered image back.
-| Input (Syntax)                          | Description                                                                                                                                                                                |
-| :-------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/latex equation <input> [transparent]` | Returns a single math equation. The input is the code that ends up in the block equation. The boolean option transparent changes the background.                                            |
-| `/latex mixed <input> [transparent]`    | Renders your LaTeX code (input) like a normal LaTeX document with your code ending up in the document enviroment. The transparent mode does the same as above and also defaults to `true`. You can use inline equations and block equations like always.|
+| Input (Syntax)                                    | Description                                                                                                                                                                                                                                                                             |
+| :------------------------------------------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/latex equation <input> [transparent]`           | Returns a single math equation. The input is the code that ends up in the block equation. The boolean option transparent changes the background.                                                                                                                                        |
+| `/latex mixed <input> [transparent] [paper-size]` | Renders your LaTeX code (input) like a normal LaTeX document with your code ending up in the document enviroment. The transparent mode does the same as above and also defaults to `true`. You can use inline equations and block equations like always. The paper-size defaults to a5. |
 
 To see which packages are included and can be used see [template.tex](https://github.com/Cowoding-Jams/Jambo/blob/main/src/util/latexCommand/template.tex) 
 
