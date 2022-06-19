@@ -7,7 +7,7 @@ The square brackets may also be used to indicate that this is a placeholder (i.e
 
 # ToDo
 - The commands always get reregistered because the comparison doesnt work [(code)](https://github.com/Cowoding-Jams/Jambo/blob/main/src/events/ready.ts#L44)
-- countryinfo string starts with [input]
+- countryinfo: the query command should have the options for all the string values to select those who start/include/end with the given input
 
 # Ideas/Brainstorming
 - birthday feature
