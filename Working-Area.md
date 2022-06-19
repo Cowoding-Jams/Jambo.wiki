@@ -10,6 +10,7 @@ The square brackets may also be used to indicate that this is a placeholder (i.e
 - countryinfo: the query command should have the options for all the string values to select those who start/include/end with the given input
 
 # Ideas/Brainstorming
+## Features
 - birthday feature
 - a welcome message and introduction from the bot for new server members
   - everyone who joins the server gets a message like: "Hey, welcome on Cowoding Jams! My name is ... and I am the brain behind this server." etc. 
@@ -17,13 +18,6 @@ The square brackets may also be used to indicate that this is a placeholder (i.e
   - wolfram alpha queries maybe with `/calculator /wolframAlpha`
   - just simple operations
 
-
-# Key Aspects
-## Language & core
-- building everything from the ground up
-- Typescript, Discord.js
-- slash commands only
-  
 ## Name ideas
 - Jam Bot
 - Jambo
@@ -31,23 +25,10 @@ The square brackets may also be used to indicate that this is a placeholder (i.e
 - Ayle
 - Ayde
 
-## Database
-- enmap
-- josh
-- sql (mysql, mariadb, pgsql)
-
 ## Hosting
 - root Server, Raspberry Pi (Lucy)
 
 # Functionality
-## Basics 
-- Input system
-  - slash commands with subcommands and parameters
-- Output system
-  - embeds
-  - reactions
-  - direct messages
-
 ## Poll system 
 In chronological order and these are subcommands.
 
@@ -107,7 +88,6 @@ In chronological order and these are subcommands.
 | `/colorRoles pick <color>`          | selecting a color from all the options             | if there is no role for that color yet create it and check if some role is unused (if yes delete it) | "This fits you great [username] :)"                     |
 | `/colorRoles add <name> <colorHex>` | adding a color with its hexadecimal code           | storing that color with its name in a database                                                       | -                                                       |
 | `/colorRoles show`                  | creates an overview with all the registered colors | -                                                                                                    | some kind of picture with all the colors and their name |
-|                                     |                                                    |                                                                                                      |                                                         |
 
 ### Interest Roles
 (roles for your favourite programming language, systems etc.)
@@ -117,6 +97,20 @@ In chronological order and these are subcommands.
 | `/interestRoles add <name> [emoji]` | adding a new entry (with an emoji maybe? idk if thats possible) | storing that interest with its name in a database                                                       | -                                                                                                       |
 | `/interestRoles show`               | creates an overview with all the registered colors              | -                                                                                                       | an embed with a list of all the interests                                                               |
 |                                     |                                                                 |                                                                                                         |                                                                                                         |
+
+## Other features
+### Reminder
+| Input (Syntax)                        | Description                                                                                     | Logic                                                   | Output                                                                                                              |
+| :------------------------------------ | :---------------------------------------------------------------------------------------------- | :------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------ |
+| `/reminder set [relative] [absolute]` | setting a reminder for yourself                                                                 | store the time and the person to remind in the database | date to unix and with the discord time formatter to check if everything worked out + button to delete that reminder |
+| `/reminder list`                      | listing all your active reminders with a id or something                                        | -                                                       | list of reminders                                                                                                   |
+| `/reminder delete <id>`               | deletes a persons reminder with an id (only the person who created it can delete it and admins) | delete from database                                    | epheramel updated list maybe                                                                                        |
+
+### Birthday feature
+| Input (Syntax)                  | Description                                                    | Logic                                                                                | Output                                                  |
+| :------------------------------ | :------------------------------------------------------------- | :----------------------------------------------------------------------------------- | :------------------------------------------------------ |
+| `/birthday add <date> <person>` | adding a birthday to the list to keep track of                 | checking if that person already has a date assoziated with them and storing the date | feedback with the person and date to check for mistakes |
+| `/birthday remove <person>`     | removing a birthday from the list (only the person and admins) | removing the birthday from the database                                              | a feedback output (worked/didn't work)                  |
 
 # Archive
 ## Core
