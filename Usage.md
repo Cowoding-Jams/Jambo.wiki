@@ -6,16 +6,14 @@ This page is divided into 2 big categories for two different groups of people.
 First things first: to run the bot on your own you need the `node.js` framework installed on your system.
 
 ## Configuring and running the bot
-1. Start by creating a Bot on the Discord Developer Portal with the necessary scopes (`bot`, `applications.commands`) and permissions.
+1. Start by creating a bot on the Discord Developer Portal with the necessary scopes (`bot`, `applications.commands`) and permissions.
 2. Add the necessary informations from there to the `.env_sample` and rename it to `.env`.
-3. Run `npm i` via the console in the directory to install all the dependencies.
-4. And use `npm run start` to build the project and run it.
+3. Edit the `src/config.ts` to your hearts content and configure the bot for your needs.
+4. Run `npm install` via the console in the directory to install all the required dependencies.
+5. Use `npm run start` to build the project and run it.
 
 ## How to use the ...
-If you already read the homepage you should have a brought overview of what each system is there for and what it can do in principal. Here we go over all the commands in detail.
-### Poll system
-
-### Role system
+If you already read the homepage you should have a brought overview of what each system is there for and what it can do in principal. Here we go over all the commands in detail. You probably won't really need it though. Most of the time the slash commands and the options with their descriptions will tell you everything you need to know.
 
 ### LaTeX utilities
 [LaTeX](https://en.wikipedia.org/wiki/LaTeX) is a system for rendering beautiful mathematical equations. The LaTeX utilities allow you to input LaTeX code and get a rendered image back.
@@ -34,8 +32,6 @@ In general the autocompletion will help you a lot to figure out what your option
 | `/country random`                                                                                                           | Gives you an overview over a randomly picked country.                                                                                                                                                                                                                                                       |
 | `/country specific <info> <country>`                                                                                        | Gives you a specific piece of data you want for a specified country.                                                                                                                                                                                                                                        |
 | `/country query <sort-criteria> <order> <scale> <filter-criteria> <relation> <filter-value> [include-data - default: true]` | Lets you query the country data with lots of options. You will see which option each parameter has when you test it. When you only want one of the things (sorting or filtering) pick `none` as the criteria. When sorting and filtering the included data will automatically pick the best option to show. |
-
-
 
 # Development
 ## Working with our system 
@@ -56,5 +52,5 @@ This gives us a lot more clearity and order.
 To use it just import the logger from the `logger.ts` in the `src` folder and use `logger.debug("xy")` (or with any other loglevel).  
 (for example importing from one of the command files looks like this: `import logger from "../logger"`)  
 
-You can set the level of detail you want in the your env file to be for example `error`, `warn`, `info` or `debug` (in order of importance). All the other levels can be found [here](https://github.com/winstonjs/winston#logging).
+You can set the level of detail you want in the your `src/config.ts` file to be for example `error`, `warn`, `info` or `debug` (in order of importance). All the other levels can be found [here](https://github.com/winstonjs/winston#logging).
 The error messages will also be stored in the `logs` folder.

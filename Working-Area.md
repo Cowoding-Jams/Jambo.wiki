@@ -12,8 +12,6 @@ The square brackets may also be used to indicate that this is a placeholder (i.e
 # Ideas/Brainstorming
 ## Features
 - birthday feature
-- a welcome message and introduction from the bot for new server members
-  - everyone who joins the server gets a message like: "Hey, welcome on Cowoding Jams! My name is ... and I am the brain behind this server." etc. 
 - a calculator
   - wolfram alpha queries maybe with `/calculator /wolframAlpha`
   - just simple operations
@@ -24,9 +22,6 @@ The square brackets may also be used to indicate that this is a placeholder (i.e
 - Akeon
 - Ayle
 - Ayde
-
-## Hosting
-- root Server, Raspberry Pi (Lucy)
 
 # Functionality
 ## Poll system 
