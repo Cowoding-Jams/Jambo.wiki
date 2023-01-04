@@ -59,10 +59,10 @@ The error messages will also be stored in the `logs` folder.
 This explains how you run a branch of your code with docker. For example on a Raspberry Pi.  
 Prerequisites: You have `docker` and `docker-compose` installed on your system and access to it.
 Steps (things in brackets are you examples you have to replace):
-1. Clone your repository in any directory.  
-`git clone https://github.com/Cowoding-Jams/Jambo.git`
+1. Clone your repository in any directory and change into it.  
+`git clone https://github.com/Cowoding-Jams/Jambo.git && cd [Jambo]`
 2. In the created directory create a file called `docker-compose.yml`.  
-`touch [Jambo]/docker-compose.yml`
+`touch docker-compose.yml`
 3. Add the following to the `docker-compose.yml` and add your secrets.
 ```yml
 version: "3.3"
@@ -79,8 +79,8 @@ services:
     volumes:
       - "./data:/app/data"
 ```
-4. Change into the directory and build the container.  
-`cd [Jambo] && docker compose build`
+4. Build the container.  
+`docker compose build`
 5. Fix the permissions to access the data folder.  
 `chown -R 1000:1000 data`
 6. Start the instance.  
