@@ -35,7 +35,7 @@ In general the autocompletion will help you a lot to figure out what your option
 
 # Development
 ## Working with our system 
-This should give you an overview over the important things to know to use our codebasis.
+This should give you an overview over the important things to know to use our code base.
 
 ### Scripts
 Currently there are 4 scripts [definied](https://github.com/Cowoding-Jams/Jambo/blob/main/package.json) for this project.  
@@ -46,11 +46,48 @@ You can run them by using `npm run [script name]`
 - `start` as a shorthand for `build` and then `run`
 
 ### Logging
-We're using winston as logger to log all the important infos instead of the typical `console.log("")`.  
-This gives us a lot more clearity and order.  
+We're using Winston as logger to log all the important infos instead of the typical `console.log("")`.  
+This gives us a lot more clarity and order.  
 
 To use it just import the logger from the `logger.ts` in the `src` folder and use `logger.debug("xy")` (or with any other loglevel).  
 (for example importing from one of the command files looks like this: `import logger from "../logger"`)  
 
 You can set the level of detail you want in the your `src/config.ts` file to be for example `error`, `warn`, `info` or `debug` (in order of importance). All the other levels can be found [here](https://github.com/winstonjs/winston#logging).
 The error messages will also be stored in the `logs` folder.
+
+## Running a development branch with Docker 
+This explains how you run a branch of your code with docker. For example on a Raspberry Pi.  
+Prerequisites: You have `docker` and `docker-compose` installed on your system and access to it.
+Steps (things in brackets are you examples you have to replace):
+1. Clone your repository in any directory.  
+`git clone https://github.com/Cowoding-Jams/Jambo.git`
+2. In the created directory create a file called `docker-compose.yml`.  
+`touch [Jambo]/docker-compose.yml`
+3. Add the following to the `docker-compose.yml` and add your secrets.
+```yml
+version: "3.3"
+
+services:
+  bot:
+    build: ./
+    image: local/[jambo]
+    container_name: "[jambo-container]"
+    restart: always
+    environment:
+      - TOKEN=[YOUR_TOKEN_HERE]
+      - DEFAULT_GUILD=[GUILD_ID]
+    volumes:
+      - "./data:/app/data"
+```
+4. Change into the directory and build the container.  
+`cd [Jambo] && docker compose build`
+5. Fix the permissions to access the data folder.  
+`chown -R 1000:1000 data`
+6. Start the instance.  
+`docker compose up -d`
+
+### To update the instance
+1. In the directory pull the latest code.  
+`git pull`
+2. Rebuild and start everything.  
+`docker compose build && docker compose up -d`
