@@ -82,7 +82,7 @@ services:
 4. Build the container.  
 `docker compose build`
 5. Fix the permissions to access the data folder.  
-`chown -R 1000:1000 data`
+`sudo chown -R 1000:1000 data`
 6. Start the instance.  
 `docker compose up -d`
 
