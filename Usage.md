@@ -58,6 +58,7 @@ The error messages will also be stored in the `logs` folder.
 ## Running a development branch with Docker 
 This explains how you run a branch of your code with docker. For example on a Raspberry Pi if you have to do some long time testing and don't want to let your work station run 24/7. For quick tests just use `npm run start`.  
 Prerequisites: You have `docker` and `docker-compose` installed on your system and access to it.  
+Note: You may have to use `docker-compose` in the commands instead of `docker compose`.   
 Steps _(things in brackets are the jambo examples you have to replace)_:
 1. Clone your repository in any directory and change into it.  
 `git clone [https://github.com/Cowoding-Jams/Jambo.git] && cd [Jambo]`
