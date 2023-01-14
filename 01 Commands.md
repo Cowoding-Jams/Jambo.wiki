@@ -365,8 +365,6 @@ The user will get this role or the role gets removed.
 
 \- Still in the works -
 
----
-
 # in-depth look (templates)
 
 ## template feature
