@@ -1,39 +1,37 @@
 
 # in-depth look
 
-### <a name="ping">Ping</a>
+## Ping
 
-#### Description
+**Description**
 
 Ping the bot to see the latency between the bot and discords API
 
-#### Arguments
+**Arguments**
 
 | id   | Required? | Name | Value | What |
 | :--- | :-------: | :--- | :---- | :--- |
 |      |           |      |       |      |
 
-#### Usage
+**Usage**
 
 | id   | Status | Slash | Name | Group | Command |
 | :--- | :----: | :---: | :--- | :---- | :------ |
 | c0   |   🟢    |   /   | ping |       |         |
 
-#### Does
+**Does**
 
 | Command | What it does      |
 | :-----: | :---------------- |
 |   c0    | executes the ping |
 
-###### ----
+## Country Info
 
-### <a name="countryinfo">Country Info</a>
-
-#### Description
+**Description**
 
 The country info system lets you get an overview over every country in the world with all the most important infos (like the population size, its flag, etc.). You can also perform queries to sort the countries and filter them by their values. There is a lot to play around with.
 
-#### Arguments
+**Arguments**
 
 | id   | Required? | Name            | Value   | What                                          |
 | :--- | :-------: | :-------------- | :------ | :-------------------------------------------- |
@@ -47,7 +45,7 @@ The country info system lets you get an overview over every country in the world
 | a7   |    no     | include-data    | Boolean | Set whether or not the list includes the data |
 | a8   |    yes    | info            | String  | The piece of data you want                    |
 
-#### Usage
+**Usage**
 
 | id   | Status | Slash | Name         | Group | Command  | Argument 1 | Argument 2 | Argument 3 | Argument 4 | Argument 5 | Argument 6 | Argument 7 |
 | :--- | :----: | :---: | :----------- | :---- | :------- | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
@@ -56,7 +54,7 @@ The country info system lets you get an overview over every country in the world
 | c2   |   🟢    |   /   | country-info |       | random   |            |            |            |            |            |            |            |
 | c3   |   🟢    |   /   | country-info |       | specific |     a8     |     a0     |            |            |            |            |            |
 
-#### Does
+**Does**
 
 | Command | What it does                                        |
 | :-----: | :-------------------------------------------------- |
@@ -65,41 +63,37 @@ The country info system lets you get an overview over every country in the world
 |   c2    | Lists all the data from a random country            |
 |   c3    | Gives you the specific information about a country  |
 
-###### ----
+## User info
 
-### <a name="userinfo">User info</a>
-
-#### Description
+**Description**
 
 Get data like badges, joined discord etc. about a given user
 
-#### Arguments
+**Arguments**
 
 | id   | Required? | Name | Value | What                              |
 | :--- | :-------: | :--- | :---- | :-------------------------------- |
 | a0   |    yes    | user | User  | The user to get information about |
 
-#### Usage
+**Usage**
 
 | id   | Status | Slash | Name      | Group | Command | Argument 1 |
 | :--- | :----: | :---: | :-------- | :---- | :------ | :--------: |
 | c0   |   🟢    |   /   | user-info |       |         |     a0     |
 
-#### Does
+**Does**
 
 | Command | What it does                 |
 | :-----: | :--------------------------- |
 |   c0    | Get information about a user |
 
-###### ----
+## Reminder
 
-### <a name="reminder">Reminder</a>
-
-#### Description
+**Description**
 
 Remind yourself about something in relative or unix time, and on desire add someone to remind too
 
-#### Arguments
+**Arguments**
 
 | id   | Required? | Name            | Value   | What                                                                                       |
 | :--- | :-------: | :-------------- | :------ | :----------------------------------------------------------------------------------------- |
@@ -113,7 +107,7 @@ Remind yourself about something in relative or unix time, and on desire add some
 | a7   |    no     | additional-ping | Mention | Additional people or roles to ping.                                                        |
 | a8   |    yes    | id              | Integer | ID of the reminder                                                                         |
 
-#### Usage
+**Usage**
 
 | id   | Status | Slash | Name     | Group | Command | Argument 1 | Argument 2 | Argument 3 | Argument 4 | Argument 5 | Argument 6 | Argument 7 | Argument 8 |
 | :--- | :----: | :---: | :------- | :---- | :------ | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
@@ -121,7 +115,7 @@ Remind yourself about something in relative or unix time, and on desire add some
 | c1   |   🟢    |   /   | reminder |       | delete  |     a8     |            |            |            |            |            |            |            |
 | c2   |   🟢    |   /   | reminder |       | list    |            |            |            |            |            |            |            |            |
 
-#### Does
+**Does**
 
 | Command | What it does                       |
 | :-----: | :--------------------------------- |
@@ -129,15 +123,13 @@ Remind yourself about something in relative or unix time, and on desire add some
 |   c1    | Delete a reminder with its id      |
 |   c2    | Shows the list of active reminders |
 
-###### ----
+## Latex
 
-### <a name="latex">Latex</a>
-
-#### Description
+**Description**
 
 With the Latex command you can generate an [LaTeX][] equation as an Image
 
-#### Arguments
+**Arguments**
 
 | id   | Required? | Name        | Value   | What                                      |
 | :--- | :-------: | :---------- | :------ | :---------------------------------------- |
@@ -145,56 +137,52 @@ With the Latex command you can generate an [LaTeX][] equation as an Image
 | a1   |    no     | transparent | Boolean | Should the background be transparent?     |
 | a2   |    no     | paper-size  | String  | Should the image size be a4 or a5?        |
 
-#### Usage
+**Usage**
 
 | id   | Status | Slash | Name         | Group | Command  | Argument 1 | Argument 2 | Argument 4 |
 | :--- | :----: | :---: | :----------- | :---- | :------- | :--------: | :--------: | :--------: |
 | c0   |   🟣    |   /   | country-info |       | equation |     a0     |     a1     |            |
 | c1   |   🟣    |   /   | country-info |       | mixed    |     a0     |     a1     |     a2     |
 
-#### Does
+**Does**
 
 | Command | What it does                                                                                       |
 | :-----: | :------------------------------------------------------------------------------------------------- |
 |   c0    | Lets you render a single LaTeX equation.                                                           |
 |   c1    | Lets you write mixed LaTeX code with text, inline equations ($x^2$) and block equations ($$x^2$$). |
 
-###### ----
+## Proposals
 
-### <a name="proposals">Proposals</a>
-
-#### Description
+**Description**
 
 Propose an Idea for the next Jam \
 \- Still in the works -
 
-#### Arguments
+**Arguments**
 
 | id   | Required? | Name | Value | What |
 | :--- | :-------: | :--- | :---- | :--- |
 | a0   |           |      |       |      |
 
-#### Usage
+**Usage**
 
 | id   | Status | Slash | Name | Group | Command | Argument 1 |
 | :--- | :----: | :---: | :--- | :---- | :------ | :--------: |
 | c0   |        |   /   |      |       |         |            |
 
-#### Does
+**Does**
 
 | Command | What it does |
 | :-----: | :----------- |
 |   c0    |              |
 
-###### ----
+## Birthday Commands
 
-### <a name="brithdaycmd">Birthday Commands</a>
-
-#### Description
+**Description**
 
 Set and edit your birthday and see if any birthdays are rolling up
 
-#### Arguments
+**Arguments**
 
 | id   | Required? | Name   | Value   | What                                                                         |
 | :--- | :-------: | :----- | :------ | :--------------------------------------------------------------------------- |
@@ -202,7 +190,7 @@ Set and edit your birthday and see if any birthdays are rolling up
 | a1   |    no     | day    | Integer | Set the day of your Birthday (day cant be higher than the month's day count) |
 | a2   |    no     | delete | Boolean | Delete your birthday                                                         |
 
-#### Usage
+**Usage**
 
 | id   | Status | Slash | Name     | Group | Command  | Argument 1 | Argument 2 | Argument 3 |
 | :--- | :----: | :---: | :------- | :---- | :------- | :--------: | :--------: | :--------: |
@@ -210,7 +198,7 @@ Set and edit your birthday and see if any birthdays are rolling up
 | c1   |   🟡    |   /   | birthday |       | my       |            |            |            |
 | c1   |   🟡    |   /   | birthday |       | upcoming |            |            |            |
 
-#### Does
+**Does**
 
 | Command | What it does                                          |
 | :-----: | :---------------------------------------------------- |
@@ -218,15 +206,13 @@ Set and edit your birthday and see if any birthdays are rolling up
 |   c1    | See what your birthday is currently set to            |
 |   c2    | See which Birthdays are coming up in the next 30 days |
 
-###### ----
+## Tracker Commands
 
-### <a name="trackercmd">Tracker Commands</a>
-
-#### Description
+**Description**
 
 See what was tracked and which games you played how long
 
-#### Arguments
+**Arguments**
 
 | id   | Required? | Name          | Value   | What                                                        |
 | :--- | :-------: | :------------ | :------ | :---------------------------------------------------------- |
@@ -238,7 +224,7 @@ See what was tracked and which games you played how long
 | a5   |    yes    | really        | Boolean | Confirmation stage 2, should tracker logs get deleted?      |
 | a6   |    yes    | user          | User    | Set user who's blacklist should get shown                   |
 
-#### Usage
+**Usage**
 
 | id   | Status | Slash | Name                  | Group      | Command    | Argument 1 | Argument 2 |
 | :--- | :----: | :---: | :-------------------- | :--------- | :--------- | :--------: | :--------: |
@@ -255,7 +241,7 @@ See what was tracked and which games you played how long
 | c10  |   🟢    |   /   | game-activity-tracker | admin      | show       |            |            |
 | c11  |   🟢    |   /   | game-activity-tracker | admin      | whitelist  |     a0     |            |
 
-#### Does
+**Does**
 
 | Command | What it does                                                                                         |
 | :-----: | :--------------------------------------------------------------------------------------------------- |
@@ -272,15 +258,13 @@ See what was tracked and which games you played how long
 |   c10   | See what is on the global blacklist                                                                  |
 |   c11   | Remove a game from the blacklist so logging for this game is activated again                         |
 
-###### ----
+## Role Commands
 
-### <a name="roles">Role Commands</a>
-
-#### Description
+**Description**
 
 Create Prompts for the given feature
 
-#### Arguments
+**Arguments**
 
 | id   | Required? | Name    | Value   | What                                                               |
 | :--- | :-------: | :------ | :------ | :----------------------------------------------------------------- |
@@ -289,7 +273,7 @@ Create Prompts for the given feature
 | a2   |    no     | start   | Role    | Delete all Roles between start and end and starting with this role |
 | a3   |    no     | end     | Role    | Delete all Roles between start and end and ending with this role   |
 
-#### Usage
+**Usage**
 
 | id   | Status | Slash | Name  | Group | Command         | Argument 1 | Argument 2 | Argument 3 |
 | :--- | :----: | :---: | :---- | :---- | :-------------- | :--------: | :--------: | :--------: |
@@ -298,7 +282,7 @@ Create Prompts for the given feature
 | c2   |   🟢    |   /   | roles |       | delete          |     a1     |     a2     |     a3     |
 | c3   |   🟢    |   /   | roles |       | pronoun-prompt  |            |            |            |
 
-#### Does
+**Does**
 
 | Command | What it does                                    |
 | :-----: | :---------------------------------------------- |
@@ -307,11 +291,9 @@ Create Prompts for the given feature
 |   c2    | Delete all or certain roles created by a prompt |
 |   c3    | Create an Pronoun prompt from the config file   |
 
-###### ----
+## Birthday feature
 
-### <a name="birthdayfeat">Birthday feature</a>
-
-#### Description
+**Description**
 
 This is Fred: 😐 \
 Fred has his Birthday at the 14th of March \
@@ -330,62 +312,56 @@ Thanks to Jambo he knows that everyone will Remember his Birthday! \
 Since this Year he spends more time being sad about Politics than being sad about his uninformed social life. \
 Be like Fred and make Sure everyone will remember you!
 
-#### When?
+**When?**
 
 If the Entered Birthday is Today the bot will send the Notification \
 when the configured offset (e.g. 6am) matches the time in your Timezone
 
-#### What?
+**What?**
 
 If this happens the Bot will Send an Birthday congratulation into the \
 Servers System Channel (the channel where discord sends welcome messages) \
 So everyone will know that its your Birthday!
 
-###### ----
+## Activity Tracker feature
 
-### <a name="trackerfeat">Activity Tracker feature</a>
+**Description**
 
-#### Description
+The Tracker will Track your Discord's Game activity for some Interesting statistics which can be seen [here](#tracker-commands)
 
-The Tracker will Track your Discord's Game activity for some Interesting statistics which can be seen [here](#trackercmd)
-
-#### When?
+**When?**
 
 If you _stop_ playing a game...
 
-#### What?
+**What?**
 
 ...The bot will store what and how long you played a game
 
-###### ----
+## Role feature
 
-### <a name="rolesfeat">Role feature</a>
-
-#### Description
+**Description**
 
 As a server admin you can give Your users the option to choose a Timezone, Color and Pronoun!
 
-#### When?
+**When?**
 
-When a user selects a role in one of the three [role-prompts](#roles)...
+When a user selects a role in one of the three [role-prompts](#role-commands)...
 
-#### What?
+**What?**
 
 The user will get this role or the role gets removed.
 
-###### ----
+## Poll feature
 
-### <a name="pollfeat">Poll feature</a>
-
-#### Description
+**Description**
 
 \- Still in the works -
 
-#### When?
+**When?**
 
 \- Still in the works -
 
-#### What?
+**What?**
 
 \- Still in the works -
 
@@ -393,26 +369,24 @@ The user will get this role or the role gets removed.
 
 # in-depth look (templates)
 
-### <a name="templateF">template feature</a>
+## template feature
 
-#### Description
+**Description**
 
 This feature **is** really amazing. When you join in a voice chat \
 you will be given a new role
 
-#### When?
+**When?**
 
 This gets activated when you join a voice chat
 
-#### What?
+**What?**
 
 If triggered the bot will give you a role
 
-###### ----
+## template command
 
-### <a name="templateC">template command</a>
-
-#### Description
+**Description**
 
 This is a really **advanced** system which does very important stuff \
 for example:
@@ -420,20 +394,20 @@ for example:
 - It calculates 1+1
 - its really cool
 
-#### Arguments
+**Arguments**
 
 | id   | Required? | Name     | Value  | What                             |
 | :--- | :-------: | :------- | :----- | :------------------------------- |
 | a0   |    yes    | template | 1-100  | Provides space for this template |
 | a1   |    no     | test     | String | Also provides space for this     |
 
-#### Usage
+**Usage**
 
 | id   | Status | Slash | Name     | Group | Command | Argument 1 | Argument 2 |  ...  |
 | :--- | :----: | :---: | :------- | :---- | :------ | :--------- | :--------- | :---: |
 | c0   |   🟢    |   /   | template |       | test    | a0         | a1         |       |
 
-#### Does
+**Does**
 
 | Command | What it does           |
 | :-----: | :--------------------- |
