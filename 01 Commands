@@ -1,5 +1,5 @@
 
-## in-depth look
+# in-depth look
 
 ### <a name="ping">Ping</a>
 
@@ -391,7 +391,7 @@ The user will get this role or the role gets removed.
 
 ---
 
-## in-depth look (templates)
+# in-depth look (templates)
 
 ### <a name="templateF">template feature</a>
 
@@ -439,11 +439,11 @@ for example:
 | :-----: | :--------------------- |
 |   c0    | Set a new state for xy |
 
-## Archive - How to use the
+# Archive - How to use the
 
 If you already read the homepage you should have a brought overview of what each system is there for and what it can do in principal. Here we go over all the commands in detail. You probably won't really need it though. Most of the time the slash commands and the options with their descriptions will tell you everything you need to know.
 
-### LaTeX utilities
+## LaTeX utilities
 
 [LaTeX](https://en.wikipedia.org/wiki/LaTeX) is a system for rendering beautiful mathematical equations. The LaTeX utilities allow you to input LaTeX code and get a rendered image back.
 | Input (Syntax)                                    | Description                                                                                                                                                                                                                                                                             |
@@ -453,7 +453,7 @@ If you already read the homepage you should have a brought overview of what each
 
 To see which packages are included and can be used see the [template.tex](https://github.com/Cowoding-Jams/Jambo/blob/main/src/util/latexCommand/template.tex)
 
-### Country info system
+## Country info system
 
 In general the autocompletion will help you a lot to figure out what your options are. Just follow it when you're unsure.
 | Input (Syntax)                                                                                                              | Description                                                                                                                                                                                                                                                                                                 |
