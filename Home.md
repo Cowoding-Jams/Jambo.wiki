@@ -1,5 +1,3 @@
-# Jambo wiki
-
 Welcome to the Jambo wiki!  
 Here you can find out what Jambo can do and how to use them.
 
