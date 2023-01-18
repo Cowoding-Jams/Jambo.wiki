@@ -18,13 +18,13 @@ Slashcommands you actively use in Discord.
 | Name             | Description                                                                             |              Details              |
 | :--------------- | :-------------------------------------------------------------------------------------- | :-------------------------------: |
 | coding-jams      | Create and manage polls and jams.                                                       |  [here](01%20Commands#pollfeat)   |
-| proposals        | Collect and manage proposals for the jams.                                              |  [here](01%20Commands#proposals)  |
-| reminders        | Remind yourself about something.                                                        |  [here](01%20Commands#reminder)   |
+| proposal         | Collect and manage proposals for the jams.                                              |  [here](01%20Commands#proposals)  |
+| reminder         | Remind yourself about something.                                                        |  [here](01%20Commands#reminder)   |
 | roles            | Create roles and prompts for pronouns, timezones, colors and active jam participants.   |    [here](01%20Commands#roles)    |
-| country-info     | Get information's about a country.                                                      | [here](01%20Commands#countryinfo) |
-| user-info        | Take a look at someones discord profile.                                                |  [here](01%20Commands#userinfo)   |
+| country-info     | Get and query data about countries.                                                     | [here](01%20Commands#countryinfo) |
+| user-info        | Get an overview over ones profile.                                                      |  [here](01%20Commands#userinfo)   |
 | activity-tracker | Request stats about the tracked activity.                                               | [here](01%20Commands#trackercmd)  |
-| birthdays        | Keeps track of birthdays and congratulates the user.                                    | [here](01%20Commands#brithdaycmd) |
+| birthday         | Set your own birthday.                                                                  | [here](01%20Commands#brithdaycmd) |
 | latex            | Render beautiful math equations with [LaTeX](https://en.wikipedia.org/wiki/LaTeX) code. |    [here](01%20Commands#latex)    |
 | ping             | Answers with "Pong!" and the ping to Discord.                                           |    [here](01%20Commands#ping)     |
 
