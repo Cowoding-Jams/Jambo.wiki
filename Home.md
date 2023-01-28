@@ -1,46 +1,42 @@
-# Jambo wiki
-
 Welcome to the Jambo wiki!  
 Here you can find out what Jambo can do and how to use them.
 
-## Brief Feature Overview
+# About us and Jambo
+
+We are a group of young and mostly queer people having a coding jam/hackathon server with monthly events. We are international and a small group of friends.  
+Our goal with Jambo was it to make organizing jams as easy as possible and have some fun features.  
+
+# Brief Feature Overview
 
 Here is a quick overview about all things Jambo can do.  
-More in-depth information is always linked and can be found further down.
+More in-depth information is always linked.
 
-|  Type  | Name             | Description                                                               | State  |           Details           |
-| :----: | :--------------- | :------------------------------------------------------------------------ | :---:  | :-------------------------: |
-| **C**  | Ping             | See what the current ping to discord is                                   |   🟢   |     [click here](01%20Commands#ping)     |
-| **C**  | Country Info     | Get information's about a country                                         |   🟢   | [click here](01%20Commands#countryinfo)  |
-| **C**  | User Info        | Take a look at someones discord profile                                   |   🟢   |   [click here](01%20Commands#userinfo)   |
-| **C**  | Reminder         | Remind yourself about something                                           |   🟢   |   [click here](01%20Commands#reminder)   |
-| **C**  | Latex            | Generate a [LaTeX](https://en.wikipedia.org/wiki/LaTeX) image from prompt |   🟢   |    [click here](01%20Commands#latex)     |
-| **C**  | Proposals        | Manage Jam proposals                                                      |   🔴   |  [click here](01%20Commands#proposals)   |
-| **FC** | Birthday         | Set and edit your Birthday                                                |   🟡   | [click here](01%20Commands#brithdaycmd)  |
-| **FC** | Activity Tracker | Request stats about the tracked activity                                  |   🟢   |  [click here](01%20Commands#trackercmd)  |
-| **FC** | Color Roles      | Create the color prompt                                                   |   🟢   |    [click here](01%20Commands#roles)     |
-| **FC** | Pronoun Roles    | Create the Pronoun prompt                                                 |   🟢   |    [click here](01%20Commands#roles)     |
-| **FC** | Timezone Roles   | Create the Timezone prompt                                                |   🟢   |    [click here](01%20Commands#roles)     |
-| **F**  | Birthday         | Congratulates people to their birthday                                    |   🟢   | [click here](01%20Commands#birthdayfeat) |
-| **F**  | Activity Tracker | Tracks all activities for interesting stats to                            |   🟢   | [click here](01%20Commands#trackerfeat)  |
-| **F**  | Color Roles      | Become COLORED                                                            |   🟢   |  [click here](01%20Commands#rolesfeat)   |
-| **F**  | Pronoun Roles    | Pick a preferred pronoun                                                  |   🟢   |  [click here](01%20Commands#rolesfeat)   |
-| **F**  | Timezone Roles   | Pick a timezone to get notified at the right time                         |   🟢   |  [click here](01%20Commands#rolesfeat)   |
-| **F**  | Polls            | Create and manage Polls                                                   |   🔴   |   [click here](01%20Commands#pollfeat)   |
+## Commands
 
-### _What does what mean?_
+Slashcommands you actively use in Discord.
 
-| Short  | Description                                                                      |
-| :----: | :------------------------------------------------------------------------------- |
-|   🟤    | Scrubbed                                                                         |
-|   ⚪    | Just an Idea                                                                     |
-|   ⚫    | Planning                                                                         |
-|   🔵    | Planned                                                                          |
-|   🔴    | Work in progress                                                                 |
-|   🟠    | Done and bug hunting                                                             |
-|   🟡    | Done and Reviewing                                                               |
-|   🟢    | Done and Pushed                                                                  |
-|   🟣    | Done but not working anymore                                                     |
-| **F**  | Feature (System which runs automatically)                                        |
-| **C**  | Command                                                                          |
-| **FC** | Command of an Feature (A Commands which e.g. changes the behavior of an Feature) |
+| Name             | Description                                                                             |              Details              |
+| :--------------- | :-------------------------------------------------------------------------------------- | :-------------------------------: |
+| coding-jams      | Create and manage polls and jams.                                                       |  [here](01%20Commands#pollfeat)   |
+| proposal         | Collect and manage proposals for the jams.                                              |  [here](01%20Commands#proposals)  |
+| reminder         | Remind yourself about something.                                                        |  [here](01%20Commands#reminder)   |
+| roles            | Create roles and prompts for pronouns, timezones, colors and active jam participants.   |    [here](01%20Commands#roles)    |
+| country-info     | Get and query data about countries.                                                     | [here](01%20Commands#countryinfo) |
+| user-info        | Get an overview over ones profile.                                                      |  [here](01%20Commands#userinfo)   |
+| activity-tracker | Request stats about the tracked activity.                                               | [here](01%20Commands#trackercmd)  |
+| birthday         | Set your own birthday.                                                                  | [here](01%20Commands#brithdaycmd) |
+| latex            | Render beautiful math equations with [LaTeX](https://en.wikipedia.org/wiki/LaTeX) code. |    [here](01%20Commands#latex)    |
+| ping             | Answers with "Pong!" and the ping to Discord.                                           |    [here](01%20Commands#ping)     |
+
+## Systems
+
+Systems that run in the background automatically performing different tasks.
+^
+| Name                    | Description                                                                |                Command to manage                 |
+| :---------------------- | :------------------------------------------------------------------------- | :----------------------------------------------: |
+| poll-system             | Makes announcements and coordinates polls with their votes and everything. | [coding-jams/poll](01%20Commands#Poll%20Feature) |
+| jam-system              | Makes announcements and creates result channels.                           |     [coding-jams/jam](01%20Commands#jamfeat)     |
+| birthday-system         | Congratulates members on their birthday.                                   |        [birthday](01%20Commands#birthday)        |
+| reminder-system         | Reminds members on time.                                                   |        [reminder](01%20Commands#reminder)        |
+| welcome-message-system  | Welcomes new members when the join the server.                             |                        -                         |
+| activity-tracker-system | Collects the activity data.                                                |   [activity-tracker](01%20Commands#trackercmd)   |

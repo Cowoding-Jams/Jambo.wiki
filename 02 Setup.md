@@ -10,3 +10,5 @@ First things first: to run the bot on your own you need the `node.js` framework 
 4. Edit the `src/config.ts` to your hearts content and configure the bot for your needs.
 5. Run `npm install` via the console in the directory to install all the required dependencies.
 6. Use `npm run start` to build the project and run it.
+
+Note: You can also use our [Docker image](https://github.com/Cowoding-Jams/Jambo/pkgs/container/jambo).
