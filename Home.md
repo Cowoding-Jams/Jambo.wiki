@@ -13,30 +13,30 @@ More in-depth information is always linked.
 
 ## Commands
 
-Slashcommands you actively use in Discord.
+Slashcommand groups you actively use in Discord.
 
-| Name             | Description                                                                             |              Details              |
-| :--------------- | :-------------------------------------------------------------------------------------- | :-------------------------------: |
-| coding-jams      | Create and manage polls and jams.                                                       |  [here](01%20Commands#pollfeat)   |
-| proposal         | Collect and manage proposals for the jams.                                              |  [here](01%20Commands#proposals)  |
-| reminder         | Remind yourself about something.                                                        |  [here](01%20Commands#reminder)   |
-| roles            | Create roles and prompts for pronouns, timezones, colors and active jam participants.   |    [here](01%20Commands#roles)    |
-| country-info     | Get and query data about countries.                                                     | [here](01%20Commands#countryinfo) |
-| user-info        | Get an overview over ones profile.                                                      |  [here](01%20Commands#userinfo)   |
-| activity-tracker | Request stats about the tracked activity.                                               | [here](01%20Commands#trackercmd)  |
-| birthday         | Set your own birthday.                                                                  | [here](01%20Commands#brithdaycmd) |
-| latex            | Render beautiful math equations with [LaTeX](https://en.wikipedia.org/wiki/LaTeX) code. |    [here](01%20Commands#latex)    |
-| ping             | Answers with "Pong!" and the ping to Discord.                                           |    [here](01%20Commands#ping)     |
+| Name             | Description                                                                             |                              Details                               |
+| :--------------- | :-------------------------------------------------------------------------------------- | :----------------------------------------------------------------: |
+| activity-tracker | Infos and fun stats about the tracked activity of the members.                          | [here](01%20Commands%20&%20Systems%20&%20Systems#activity-tracker) |
+| birthday         | Manages birthdays to celebrate each other.                                              |            [here](01%20Commands%20&%20Systems#birthday)            |
+| coding-jams      | Organize polls and jams.                                                                |          [here](01%20Commands%20&%20Systems#coding-jams)           |
+| country-info     | Get and query data about countries.                                                     |          [here](01%20Commands%20&%20Systems#country-info)          |
+| latex            | Render beautiful math equations with [LaTeX](https://en.wikipedia.org/wiki/LaTeX) code. |             [here](01%20Commands%20&%20Systems#latex)              |
+| ping             | Default ping command.                                                                   |              [here](01%20Commands%20&%20Systems#ping)              |
+| proposal         | Collect and manage proposals for the jams.                                              |            [here](01%20Commands%20&%20Systems#proposal)            |
+| reminder         | Remind yourself about something.                                                        |            [here](01%20Commands%20&%20Systems#reminder)            |
+| roles            | Create roles and prompts.                                                               |             [here](01%20Commands%20&%20Systems#roles)              |
+| user-info        | Get an overview over ones profile.                                                      |           [here](01%20Commands%20&%20Systems#user-info)            |
 
 ## Systems
 
 Systems that run in the background automatically performing different tasks.
-^
-| Name                    | Description                                                                |                Command to manage                 |
-| :---------------------- | :------------------------------------------------------------------------- | :----------------------------------------------: |
-| poll-system             | Makes announcements and coordinates polls with their votes and everything. | [coding-jams/poll](01%20Commands#Poll%20Feature) |
-| jam-system              | Makes announcements and creates result channels.                           |     [coding-jams/jam](01%20Commands#jamfeat)     |
-| birthday-system         | Congratulates members on their birthday.                                   |        [birthday](01%20Commands#birthday)        |
-| reminder-system         | Reminds members on time.                                                   |        [reminder](01%20Commands#reminder)        |
-| welcome-message-system  | Welcomes new members when the join the server.                             |                        -                         |
-| activity-tracker-system | Collects the activity data.                                                |   [activity-tracker](01%20Commands#trackercmd)   |
+
+| Name                    | Description                                                                |                           Details                           |
+| :---------------------- | :------------------------------------------------------------------------- | :---------------------------------------------------------: |
+| activity-tracker-system | Collects the activity data.                                                | [here](01%20Commands%20&%20Systems#activity-tracker-system) |
+| birthday-system         | Congratulates members on their birthday.                                   |     [here](01%20Commands%20&%20Systems#birthday-system)     |
+| jam-system              | Makes announcements and creates result channels.                           |       [here](01%20Commands%20&%20Systems#jam-system)        |
+| poll-system             | Makes announcements and coordinates polls with their votes and everything. |       [here](01%20Commands%20&%20Systems#poll-system)       |
+| reminder-system         | Reminds members on time.                                                   |     [here](01%20Commands%20&%20Systems#reminder-system)     |
+| welcome-message-system  | Welcomes new members when the join the server.                             | [here](01%20Commands%20&%20Systems#welcome-message-system)  |
