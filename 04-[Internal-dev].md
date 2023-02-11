@@ -2,6 +2,7 @@ Some notes for our internal dev team.
 
 # ToDo
 
+- coding-jams: Fix extend command to update events correctly!
 - activity-tracker: Fix the list command. 100+ pages are too many and just not useful.
 - country-info: the query command should have the options for all the string values to select those who start/include/end with the given input
 
