@@ -157,7 +157,7 @@ The data will be used and managed by the [activity-tracker commands](#activity-t
 
 ## poll-system
 
-The poll-system is there to make announcements for a given poll. The polls are managed with the [coding-jam commands](#coding-jams). There will be an announcement one day before the poll starts announcing with the currently selected proposals for it and some other infos, 
+The poll-system is there to make announcements for a given poll. The polls are managed with the [coding-jam commands](#coding-jams). There will be an announcement one day before the poll starts announcing with the currently selected proposals for it and some other infos,
 an announcement when the poll opens with the prompt to vote and an announcement when the poll is closed with the winner and the top 10 proposals.
 
 ## jam-system
