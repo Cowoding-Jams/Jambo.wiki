@@ -13,4 +13,4 @@ First things first: to run the bot on your own you need the `node.js` framework 
 
 Note: You can also use our [Docker image](https://github.com/Cowoding-Jams/Jambo/pkgs/container/jambo).
 
-See also: [Running a development version with Docker](03%20Development.md#Running%20a%20development%20version%20with%20Docker)
+See also: [Running a development version with Docker](03%20Development#Running%20a%20development%20version%20with%20Docker)

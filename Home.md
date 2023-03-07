@@ -15,18 +15,18 @@ More in-depth information is always linked.
 
 Slashcommand groups you actively use in Discord.
 
-| Name             | Description                                                                             |                              Details                               |
-| :--------------- | :-------------------------------------------------------------------------------------- | :----------------------------------------------------------------: |
-| activity-tracker | Infos and fun stats about the tracked activity of the members.                          | [here](01%20Commands%20&%20Systems%20&%20Systems#activity-tracker) |
-| birthday         | Manages birthdays to celebrate each other.                                              |            [here](01%20Commands%20&%20Systems#birthday)            |
-| coding-jams      | Organize polls and jams.                                                                |          [here](01%20Commands%20&%20Systems#coding-jams)           |
-| country-info     | Get and query data about countries.                                                     |          [here](01%20Commands%20&%20Systems#country-info)          |
-| latex            | Render beautiful math equations with [LaTeX](https://en.wikipedia.org/wiki/LaTeX) code. |             [here](01%20Commands%20&%20Systems#latex)              |
-| ping             | Default ping command.                                                                   |              [here](01%20Commands%20&%20Systems#ping)              |
-| proposal         | Collect and manage proposals for the jams.                                              |            [here](01%20Commands%20&%20Systems#proposal)            |
-| reminder         | Remind yourself about something.                                                        |            [here](01%20Commands%20&%20Systems#reminder)            |
-| roles            | Create roles and prompts.                                                               |             [here](01%20Commands%20&%20Systems#roles)              |
-| user-info        | Get an overview over ones profile.                                                      |           [here](01%20Commands%20&%20Systems#user-info)            |
+| Name             | Description                                                                             |                       Details                        |
+| :--------------- | :-------------------------------------------------------------------------------------- | :--------------------------------------------------: |
+| activity-tracker | Infos and fun stats about the tracked activity of the members.                          | [here](01%20Commands%20&%20Systems#activity-tracker) |
+| birthday         | Manages birthdays to celebrate each other.                                              |     [here](01%20Commands%20&%20Systems#birthday)     |
+| coding-jams      | Organize polls and jams.                                                                |   [here](01%20Commands%20&%20Systems#coding-jams)    |
+| country-info     | Get and query data about countries.                                                     |   [here](01%20Commands%20&%20Systems#country-info)   |
+| latex            | Render beautiful math equations with [LaTeX](https://en.wikipedia.org/wiki/LaTeX) code. |      [here](01%20Commands%20&%20Systems#latex)       |
+| ping             | Default ping command.                                                                   |       [here](01%20Commands%20&%20Systems#ping)       |
+| proposal         | Collect and manage proposals for the jams.                                              |     [here](01%20Commands%20&%20Systems#proposal)     |
+| reminder         | Remind yourself about something.                                                        |     [here](01%20Commands%20&%20Systems#reminder)     |
+| roles            | Create roles and prompts.                                                               |      [here](01%20Commands%20&%20Systems#roles)       |
+| user-info        | Get an overview over ones profile.                                                      |    [here](01%20Commands%20&%20Systems#user-info)     |
 
 ## Systems
 
