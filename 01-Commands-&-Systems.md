@@ -92,7 +92,7 @@ Render beautiful text and mathematical content using [LaTeX](https://en.wikipedi
 | Commands          | Does                                                                                               |
 | :---------------- | :------------------------------------------------------------------------------------------------- |
 | `/latex equation` | Returns a single math equation. The input is the code that ends up in the block equation.          |
-| `/latex mixed`    | Lets you write mixed LaTeX code with text, inline equations ($x^2$) and block equations ($$x^2$$). |
+| `/latex mixed`    | Lets you write mixed LaTeX code with text, inline equations (`$x^2$`) and block equations (`$$x^2$$`). |
 
 ## ping
 
